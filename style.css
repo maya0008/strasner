@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+header {
+  background: #1f4106;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+h2 {
+  color: #1f4106;
+}
+
+.more-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #1f4106;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.more-link:hover {
+  background: #1f4106;
+}
+
+footer {
+  background: #1f4106;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* לוח שנה עם תארכים משפחתיים חשובים 
+עץ משפחה 
+לדוגמא אליק- אב המשפחה יוצר הספר "שם הספר" בלה -אם המשפחה שיוצרת שני ספרים מסוג ככה וןככה אדוארד אמן בנשמה 
+הוא במעשה סיים תואר שני בלה בלה בלה בסן פטרבורד עובד כמורה למשהו לא רומנו ומעביר חוגים בציור וגרפיקה ומנהל בית דפוס 
+משלב את הכישרון שלו בציור גם בתחום המעשי שזה תחום הגרםפיקה מלי נאמנה כמו ספר חוקים מצליחה לשלב דיוק משםפחתי עם חום שמפחתי 
+תמיד תדאג שהצדק והחיוב ליכו יחד   */
